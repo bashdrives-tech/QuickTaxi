@@ -21,7 +21,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>One Way Taxi Drop Coimbatore | Quicktaxi Outstation Cabs</title>
-    <meta name="description" content="Book affordable one-way taxi drops from Coimbatore to Ooty, Munnar, Kodaikanal, Bangalore, Chennai, Madurai, Salem. Pay only for one way. From ₹14/km.">
+    <meta name="description" content="Book affordable one-way taxi drops from Coimbatore to Ooty, Munnar, Kodaikanal, Bangalore, Chennai, Madurai, Salem. Pay only for one way. From ₹16/km.">
     <meta property="og:title" content="One Way Taxi Drop Coimbatore | Quicktaxi Outstation Cabs">
     <meta property="og:description" content="Pay only for the distance traveled. Verified drivers, sanitized AC cabs, 24/7 airport and outstation drops.">
     <link rel="canonical" href="https://quicktaxi.co.in/oneway.html">
@@ -651,7 +651,7 @@
                     </div>
                     <div class="hero-trust-metrics">
                         <div class="trust-metric">
-                            <h4>₹14/KM</h4>
+                            <h4>₹16/KM</h4>
                             <p>Starting Rate</p>
                         </div>
                         <div class="trust-metric">
@@ -705,9 +705,10 @@
                             <div class="input-wrap">
                                 <i class="fas fa-car"></i>
                                 <select id="carSelect">
-                                    <option value="sedan">Sedan (Dzire/Etios) — ₹14/KM</option>
-                                    <option value="suv">SUV (Ertiga/Rumion) — ₹18/KM</option>
-                                    <option value="innova">Innova Crysta Premium — ₹20/KM</option>
+                                    <option value="sedan">Sedan (Dzire/Etios) — ₹16/KM</option>
+                                    <option value="suv">SUV (Ertiga/Rumion) — ₹19/KM</option>
+                                    <option value="innova">Innova — ₹21/KM</option>
+                                    <option value="crysta">Innova Crysta Premium — ₹25/KM</option>
                                     <option value="urbania">Urbania Luxury (13 Seater) — ₹40/KM</option>
                                 </select>
                             </div>
@@ -802,7 +803,7 @@
                 <div class="fleet-item">
                     <div class="fleet-thumb">
                         <img src="/dzire.png" alt="Dzire Sedan">
-                        <span class="fleet-rate-badge">₹14 / KM</span>
+                        <span class="fleet-rate-badge">₹16 / KM</span>
                     </div>
                     <div class="fleet-body">
                         <span class="fleet-cat">Sedan</span>
@@ -819,7 +820,7 @@
                 <div class="fleet-item">
                     <div class="fleet-thumb">
                         <img src="/innova.png" alt="Ertiga SUV">
-                        <span class="fleet-rate-badge">₹18 / KM</span>
+                        <span class="fleet-rate-badge">₹19 / KM</span>
                     </div>
                     <div class="fleet-body">
                         <span class="fleet-cat">SUV</span>
@@ -836,7 +837,7 @@
                 <div class="fleet-item">
                     <div class="fleet-thumb">
                         <img src="/crysta.png" alt="Innova Crysta">
-                        <span class="fleet-rate-badge">₹20 / KM</span>
+                        <span class="fleet-rate-badge">₹25 / KM</span>
                     </div>
                     <div class="fleet-body">
                         <span class="fleet-cat">Executive MUV</span>
@@ -952,19 +953,25 @@
                     <tbody>
                         <tr>
                             <td><strong>Sedan (Dzire/Etios)</strong></td>
-                            <td><span class="tariff-badge-rate">₹14 / KM</span></td>
+                            <td><span class="tariff-badge-rate">₹16 / KM</span></td>
                             <td>130 KM Minimum</td>
                             <td>₹400 / Day</td>
                         </tr>
                         <tr>
                             <td><strong>SUV (Ertiga/Rumion)</strong></td>
-                            <td><span class="tariff-badge-rate">₹18 / KM</span></td>
+                            <td><span class="tariff-badge-rate">₹19 / KM</span></td>
+                            <td>130 KM Minimum</td>
+                            <td>₹400 / Day</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Innova</strong></td>
+                            <td><span class="tariff-badge-rate">₹21 / KM</span></td>
                             <td>130 KM Minimum</td>
                             <td>₹400 / Day</td>
                         </tr>
                         <tr>
                             <td><strong>Innova Crysta Premium</strong></td>
-                            <td><span class="tariff-badge-rate">₹20 / KM</span></td>
+                            <td><span class="tariff-badge-rate">₹25 / KM</span></td>
                             <td>130 KM Minimum</td>
                             <td>₹400 / Day</td>
                         </tr>
@@ -1147,7 +1154,7 @@
         
         const oneWayDist = parseFloat(kmInput);
         const carType = document.getElementById('carSelect').value;
-        let ratePerKm = carType === 'suv' ? 18 : carType === 'innova' ? 20 : carType === 'urbania' ? 40 : 14;
+        let ratePerKm = carType === 'suv' ? 19 : carType === 'innova' ? 21 : carType === 'crysta' ? 25 : carType === 'urbania' ? 40 : 16;
         let billingDist = oneWayDist < 130 ? 130 : oneWayDist;
         let estimatedPrice = (billingDist * ratePerKm) + 400;
         
